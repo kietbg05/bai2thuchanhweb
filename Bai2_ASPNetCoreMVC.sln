@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bai2_ASPNetCoreMVC", "Bai2_ASPNetCoreMVC.csproj", "{F48188C1-6533-4C3D-8E53-B7BCB7203DCC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F48188C1-6533-4C3D-8E53-B7BCB7203DCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F48188C1-6533-4C3D-8E53-B7BCB7203DCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F48188C1-6533-4C3D-8E53-B7BCB7203DCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F48188C1-6533-4C3D-8E53-B7BCB7203DCC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {14493974-A23A-4229-9429-FF02D7BAD07A}
+	EndGlobalSection
+EndGlobal
